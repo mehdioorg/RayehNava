@@ -1,7 +1,7 @@
 
 # RayehNava | رایحه نوا
 <p align="center">
-  <img src="assets/images/rayehnava-poster.png" width="700" alt="RayehNava Project Poster">
+  <img src="/rayehnava-poster.png" width="700" alt="RayehNava Project Poster">
 </p>
 A Telegram bot platform for managing and publishing audiobooks and podcasts.
 
