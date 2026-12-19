@@ -1,0 +1,31 @@
+const { Markup } = require("telegraf");
+
+module.exports = () =>
+
+    Markup.inlineKeyboard([
+
+        [
+            Markup.button.callback("📚 کتاب‌های صوتی", "admin_books")
+        ],
+
+        [
+            Markup.button.callback("🎙 پادکست‌ها", "admin_podcasts")
+        ],
+
+        [
+            Markup.button.callback("✨ جدیدترین آثار", "admin_featured")
+        ],
+
+        [
+            Markup.button.callback("🏷 دسته‌بندی‌ها", "admin_categories")
+        
+        ]
+
+        [
+            Markup.button.callback(
+                "🔙 بازگشت به پنل مدیریت",
+                "open_owner_panel"
+            )
+        ]
+
+    ]);
